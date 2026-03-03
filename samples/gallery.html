@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Portfolio Filter Fixed</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <style>
+    /* Hide all project groups */
+    .projects>div,
+    .similar-projects>div {
+      display: none;
+    }
+
+    /* Show selected category */
+    #all:checked~.projects .all,
+    #cms:checked~.projects .cms,
+    #lms:checked~.projects .lms,
+    #ecom:checked~.projects .ecom {
+      display: grid;
+    }
+
+    /* Show similar projects */
+    #cms:checked~.similar-projects .cms-similar,
+    #lms:checked~.similar-projects .lms-similar,
+    #ecom:checked~.similar-projects .ecom-similar {
+      display: grid;
+    }
+  </style>
+</head>
+
+<body class="bg-gray-100">
+
+  <section class="py-16">
+    <div class="max-w-7xl mx-auto px-6">
+
+      <h2 class="text-3xl font-bold text-center mb-8">Our Portfolio</h2>
+
+      <!-- Radio Buttons (MUST be above everything) -->
+      <input type="radio" name="filter" id="all" checked class="hidden">
+      <input type="radio" name="filter" id="cms" class="hidden">
+      <input type="radio" name="filter" id="lms" class="hidden">
+      <input type="radio" name="filter" id="ecom" class="hidden">
+
+      <!-- Filter Buttons -->
+      <div class="flex justify-center gap-4 mb-10 flex-wrap">
+        <label for="all" class="px-5 py-2 bg-blue-600 text-white rounded cursor-pointer hover:bg-blue-700">All</label>
+        <label for="cms" class="px-5 py-2 bg-blue-600 text-white rounded cursor-pointer hover:bg-blue-700">CMS</label>
+        <label for="lms" class="px-5 py-2 bg-blue-600 text-white rounded cursor-pointer hover:bg-blue-700">LMS</label>
+        <label for="ecom"
+          class="px-5 py-2 bg-blue-600 text-white rounded cursor-pointer hover:bg-blue-700">E-Commerce</label>
+      </div>
+
+      <!-- Projects -->
+      <div class="projects">
+
+        <!-- ALL -->
+        <div class="all grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+          <div class="bg-white shadow-xl p-4 rounded">
+            <img src="https://via.placeholder.com/400x250" class="w-full rounded mb-3">
+            <h3 class="font-semibold">CMS Website</h3>
+          </div>
+
+          <div class="bg-white shadow-xl p-4 rounded">
+            <img src="https://via.placeholder.com/400x250" class="w-full rounded mb-3">
+            <h3 class="font-semibold">LMS Platform</h3>
+          </div>
+
+          <div class="bg-white shadow-xl p-4 rounded">
+            <img src="https://via.placeholder.com/400x250" class="w-full rounded mb-3">
+            <h3 class="font-semibold">E-Commerce Store</h3>
+          </div>
+        </div>
+
+        <!-- CMS -->
+        <div class="cms grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+          <div class="bg-white shadow-xl p-4 rounded">
+            <img src="https://via.placeholder.com/400x250" class="w-full rounded mb-3">
+            <h3 class="font-semibold">WordPress CMS</h3>
+          </div>
+        </div>
+
+        <!-- LMS -->
+        <div class="lms grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+          <div class="bg-white shadow-xl p-4 rounded">
+            <img src="https://via.placeholder.com/400x250" class="w-full rounded mb-3">
+            <h3 class="font-semibold">Online Learning LMS</h3>
+          </div>
+        </div>
+
+        <!-- E-Commerce -->
+        <div class="ecom grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+          <div class="bg-white shadow-xl p-4 rounded">
+            <img src="https://via.placeholder.com/400x250" class="w-full rounded mb-3">
+            <h3 class="font-semibold">Shopify Store</h3>
+          </div>
+        </div>
+
+      </div>
+
+
+    </div>
+  </section>
+
+</body>
+
+</html>

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fixed Background Section</title>
+<script src="https://cdn.tailwindcss.com"></script>
+
+<style>
+  .fixed-bg {
+    background-image: url('https://images.unsplash.com/photo-1500530855697-b586d89ba3ee');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed; /* Important */
+    height: 100vh;
+  }
+</style>
+
+</head>
+<body class="bg-gray-100">
+
+<!-- Normal Content -->
+<section class="h-screen flex items-center justify-center bg-white">
+  <h1 class="text-4xl font-bold">Scroll Down 👇</h1>
+</section>
+
+<!-- Fixed Background Section -->
+<section class="fixed-bg flex items-center justify-center text-white">
+  <div class="bg-black/50 p-10 rounded-xl text-center">
+    <h2 class="text-4xl font-bold mb-4">Fixed Background Image</h2>
+    <p class="text-lg">Content scrolls over the image</p>
+  </div>
+</section>
+
+<!-- More Content -->
+<section class="h-screen flex items-center justify-center bg-white">
+  <h2 class="text-4xl font-bold">More Content Here</h2>
+</section>
+
+</body>
+</html>

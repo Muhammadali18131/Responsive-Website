@@ -1,0 +1,74 @@
+@import url('https://fonts.googleapis.com/css2?family=Meie+Script&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.logo {
+  height: 20px;
+}
+
+/*================================== Services Section =============================*/
+
+/* Custom classes for 3D card flip */
+.perspective {
+  perspective: 1000px;
+}
+
+.transform-style-preserve-3d {
+  transform-style: preserve-3d;
+}
+
+.backface-hidden {
+  backface-visibility: hidden;
+}
+
+.rotate-y-180 {
+  transform: rotateY(180deg);
+}
+
+/*================================== Potfolio Section =============================*/
+
+/* Hide all project groups */
+.projects>div,
+.similar-projects>div {
+  display: none;
+}
+
+/* Show selected category */
+#all:checked~.projects .all,
+#cms:checked~.projects .cms,
+#lms:checked~.projects .lms,
+#ecom:checked~.projects .ecom {
+  display: grid;
+}
+
+/* Show similar projects */
+#cms:checked~.similar-projects .cms-similar,
+#lms:checked~.similar-projects .lms-similar,
+#ecom:checked~.similar-projects .ecom-similar {
+  display: grid;
+}
+
+.fixed-bg {
+  background-image: url("../images/parallox1.jpg");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  /* Important */
+  height: 30vh;
+}
+
+.qoute {
+  font-family: 'Meie Script', cursive;
+  font-size: 2rem;
+  text-align: center;
+  padding: 2rem;
+}
+
+.portfolio-Img {
+  height: 16rem;
+  width: 20%;
+}

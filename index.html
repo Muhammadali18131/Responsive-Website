@@ -1,0 +1,582 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<!-- ===== Head Section Starts ===== -->
+
+<head>
+  <meta charset="UTF-8">
+  <title>Web Agency</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@7.2.0/css/all.min.css"
+      integrity=""
+      crossorigin="anonymous">
+
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<!-- ===== Head Section Ends ===== -->
+
+
+<body class="bg-gray-100">
+
+  <!-- ===== Header Starts ===== -->
+  <header class="bg-gray-800 shadow-md sticky">
+
+    <!-- ===== Navigation Starts ===== -->
+    <nav class="max-w-7xl mx-auto px-6">
+
+      <div class="flex justify-between items-center h-16 ">
+
+        <!-- Logo -->
+        <div class="text-white text-2xl font-bold float-right">
+          <img class="logo" src="assets/images/logo.png" alt="">
+        Web Agency
+        </div>
+
+        <!-- Navigation Links -->
+        <ul class="hidden md:flex space-x-6 text-white font-medium">
+
+          <li>
+            <a href="#home" class="hover:text-yellow-300 transition duration-300">
+              Home
+            </a>
+          </li>
+
+          <li>
+            <a href="#services" class="hover:text-yellow-300 transition duration-300">
+              Services
+            </a>
+          </li>
+
+          <li>
+            <a href="#portfolio" class="hover:text-yellow-300 transition duration-300">
+              Portfolio
+            </a>
+          </li>
+
+          <li>
+            <a href="#contactus" class="hover:text-yellow-300 transition duration-300">
+              Contact Us
+            </a>
+          </li>
+
+          <li>
+            <a href="#about" class="hover:text-yellow-300 transition duration-300">
+              About
+            </a>
+          </li>
+
+        </ul>
+
+      </div>
+
+    </nav>
+    <!-- ===== Navigation Ends ===== -->
+
+  </header>
+  <!-- ===== Header Ends ===== -->
+
+
+  <!-- ===== Main Content Starts ===== -->
+  <main class="text-center">
+
+    <!-- Home Section Start -->
+    <section id="home" class="relative w-full h-[77vh] bg-cover bg-center"
+      style="background-image: url('assets/images/hero-image.jpg');">
+
+      <!-- Optional Overlay -->
+      <div class="absolute inset-0 bg-black/40"></div>
+
+      <!-- Hero Content -->
+      <div class="relative z-10 flex flex-col items-center justify-center h-full text-center px-2 ">
+        <h1 class="text-4xl md:text-4xl font-bold text-white shadow-lg">
+          Adela Solutions<br>Empowering Your Business
+        </h1>
+        <p class="text-lg text-white mt-4">
+          We design and build responsive websites, apps, and digital solutions that help your business <br> grow and
+          stand out online.
+        </p>
+      </div>
+
+
+    </section>
+    <!-- Home Section End -->
+
+    <!-- ===== Services Section Start ===== -->
+    <section id="services" class="py-16">
+      <div class="max-w-7xl mx-auto px-6 text-center mb-12">
+        <h2 class="text-2xl font-semibold text-gray-700 underline decoration-red-500 decoration-2 underline-offset-4">
+          Our Services</h2>
+        <p class="text-gray-600 mt-2">We provide top-notch solutions for your business needs.</p>
+      </div>
+
+      <!-- Grid Container -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 max-w-7xl mx-auto px-6">
+
+        <!-- Card 1 -->
+        <div
+          class="bg-white rounded-lg overflow-hidden shadow-left-bottom transition-transform transform hover:-translate-y-1 hover:scale-105">
+          <img src="assets/images/Web-Designing.jpg" alt="Service 1" class="w-full h-48 object-cover">
+          <div class="p-4">
+            <h3 class="text-xl font-semibold text-gray-800 mb-2">Web Design</h3>
+            <p class="text-gray-600 text-sm">We create modern, responsive websites that look great on all devices.</p>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div
+          class="bg-white rounded-lg overflow-hidden shadow-left-bottom transition-transform transform hover:-translate-y-1 hover:scale-105">
+          <img src="assets/images/web-Development.jpg" alt="Service 2" class="w-full h-48 object-cover">
+          <div class="p-4">
+            <h3 class="text-xl font-semibold text-gray-800 mb-2">Web Development</h3>
+            <p class="text-gray-600 text-sm">Fast and scalable web applications built to suit your needs.</p>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div
+          class="bg-white rounded-lg overflow-hidden shadow-left-bottom transition-transform transform hover:-translate-y-1 hover:scale-105">
+          <img src="assets/images/seo-Optimazation.jpg" alt="Service 3" class="w-full h-48 object-cover">
+          <div class="p-4">
+            <h3 class="text-xl font-semibold text-gray-800 mb-2">SEO Optimization</h3>
+            <p class="text-gray-600 text-sm">Improve website visibility and reach more customers online.</p>
+          </div>
+        </div>
+
+        <!-- Card 4 -->
+        <div
+          class="bg-white rounded-lg overflow-hidden shadow-left-bottom transition-transform transform hover:-translate-y-1 hover:scale-105">
+          <img src="assets/images/graphic-designing.jpg" alt="Service 4" class="w-full h-48 object-cover">
+          <div class="p-4">
+            <h3 class="text-xl font-semibold text-gray-800 mb-2">Graphic Designing</h3>
+            <p class="text-gray-600 text-sm">Creative and professional graphic design services for your brand identity.
+            </p>
+          </div>
+        </div>
+
+        <!-- Card 5 -->
+        <div
+          class="bg-white rounded-lg overflow-hidden shadow-left-bottom transition-transform transform hover:-translate-y-1 hover:scale-105">
+          <img src="assets/images/uxui-Designing.jpg" alt="Service 5" class="w-full h-48 object-cover">
+          <div class="p-4">
+            <h3 class="text-xl font-semibold text-gray-800 mb-2">UI/UX Design</h3>
+            <p class="text-gray-600 text-sm">Intuitive user interfaces and seamless experiences for your apps.</p>
+          </div>
+        </div>
+
+        <!-- Card 6 -->
+        <div
+          class="bg-white rounded-lg overflow-hidden shadow-left-bottom transition-transform transform hover:-translate-y-1 hover:scale-105">
+          <img src="assets/images/app-Devlopment.jpg" alt="Service 6" class="w-full h-48 object-cover">
+          <div class="p-4">
+            <h3 class="text-xl font-semibold text-gray-800 mb-2">App Development</h3>
+            <p class="text-gray-600 text-sm">Developing mobile applications that are fast, reliable, and user-friendly.
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+    <!-- ===== Services Section End ===== -->
+
+    <!-- Extra Section Start -->
+    <section id="extra" class="fixed-bg py-3">
+      
+      <!-- Fixed Background Section -->
+      <section class="fixed-bg flex items-center justify-center text-white">
+        <div class="bg-black/50 p-3 rounded-xl text-center">
+          <h4 class="text-3xl font-bold quote"> "It always seems impossible until it's done."</h4>
+          <p class="text-lg ">Nelson Mandela</p>
+        </div>
+      </section>
+
+    <!-- Extra Section End -->
+
+    <!-- ===== Portfolio Section Start ===== -->
+    <section id="portfolio" class="py-16">
+      <div class="max-w-7xl mx-auto px-6 text-center mb-12">
+        <h2 class="text-2xl font-semibold text-gray-700 underline decoration-red-500 decoration-2 underline-offset-4">
+          Our Portfolio
+        </h2>
+        <p class="text-gray-600">Check out our latest projects across different categories.</p>
+      </div>
+    
+      <!-- Radio Buttons (MUST be above everything) -->
+      <input type="radio" name="filter" id="all" checked class="hidden">
+      <input type="radio" name="filter" id="cms" class="hidden">
+      <input type="radio" name="filter" id="lms" class="hidden">
+      <input type="radio" name="filter" id="ecom" class="hidden">
+
+      <!-- Filter Buttons -->
+      <div class="flex justify-center gap-4 mb-10 flex-wrap">
+        <label for="all" class="px-5 py-2 bg-blue-600 text-white rounded cursor-pointer hover:bg-blue-700">All</label>
+        <label for="cms" class="px-5 py-2 bg-blue-600 text-white rounded cursor-pointer hover:bg-blue-700">CMS</label>
+        <label for="lms" class="px-5 py-2 bg-blue-600 text-white rounded cursor-pointer hover:bg-blue-700">LMS</label>
+        <label for="ecom"
+          class="px-5 py-2 bg-blue-600 text-white rounded cursor-pointer hover:bg-blue-700">E-Commerce</label>
+      </div>
+
+      <!-- Projects -->
+      <div class="projects">
+
+        <!-- ALL -->
+        <div class="all grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+
+          <!-- ======================= CMS =========================== -->
+          <!-- CMS website 1 -->
+          <div class="bg-white shadow-xl p-4 rounded">
+            <img src="assets/images/cms-1.jpg" class="portfolio-Img w-full rounded mb-3"">
+            <h3 class="font-semibold">CMS Website</h3>
+          </div>
+          <!-- CMS website 2 -->
+          <div class="bg-white shadow-xl p-4 rounded">
+            <img src="assets/images/cms-2.jpg" class="portfolio-Img w-full rounded mb-3"">
+            <h3 class="font-semibold">CMS Website</h3>
+          </div>
+          <!-- CMS website 3 -->
+          <div class="bg-white shadow-xl p-4 rounded">
+            <img src="assets/images/cms-3.jpg" class="portfolio-Img w-full rounded mb-3"">
+            <h3 class="font-semibold">CMS Website</h3>
+          </div>
+          
+
+          <!-- ======================= E-Commerce ===================-->
+
+           <!-- E-Commerce website 1 -->
+          <div class="bg-white shadow-xl p-4 rounded">
+            <img src="assets/images/e-commerce.jpg" class="portfolio-Img w-full rounded mb-3"">
+            <h3 class="font-semibold">E-commerce Website</h3>
+          </div>
+           <!-- E-Commerce website 2 -->
+         
+          <div class="bg-white shadow-xl p-4 rounded">
+            <img src="assets/images/e-commerce3.jpg" class="portfolio-Img w-full rounded mb-3"">
+            <h3 class="font-semibold">E-commerce Website</h3>
+          </div>
+           <!-- E-Commerce website 3 -->
+          <div class="bg-white shadow-xl p-4 rounded">
+            <img src="assets/images/e-commerce4.jpg" class="portfolio-Img w-full rounded mb-3"">
+            <h3 class="font-semibold">E-commerce Website</h3>
+          </div>
+         
+
+          <!-- ======================= LMS ===================-->
+
+           <!-- LMS website 3 -->
+          <div class="bg-white shadow-xl p-4 rounded">
+            <img src="assets/images/lms-1.jpg" class="portfolio-Img w-full rounded mb-3"">
+            <h3 class="font-semibold">LMS Website</h3>
+          </div>
+           <!-- LMS website 3 -->
+          <div class="bg-white shadow-xl p-4 rounded">
+            <img src="assets/images/lms3.jpg" class="portfolio-Img w-full rounded mb-3"">
+            <h3 class="font-semibold">LMS Website</h3>
+          </div>
+
+          
+
+        
+
+       
+        
+
+
+      </div>
+
+             <!-- CMS -->
+        <div class="cms grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+           <!-- CMS website 1 -->
+          <div class="bg-white shadow-xl p-4 rounded">
+            <img src="assets/images/cms-1.jpg" class="portfolio-Img w-full rounded mb-3"">
+            <h3 class="font-semibold">CMS Website</h3>
+          </div>
+          <!-- CMS website 2 -->
+          <div class="bg-white shadow-xl p-4 rounded">
+            <img src="assets/images/cms-2.jpg" class="portfolio-Img w-full rounded mb-3"">
+            <h3 class="font-semibold">CMS Website</h3>
+          </div>
+          <!-- CMS website 3 -->
+          <div class="bg-white shadow-xl p-4 rounded">
+            <img src="assets/images/cms-3.jpg" class="portfolio-Img w-full rounded mb-3"">
+            <h3 class="font-semibold">CMS Website</h3>
+          </div>
+        </div>
+
+             <!-- E-Commerce -->
+        <div class="ecom grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+          
+           <!-- E-Commerce website 1 -->
+          <div class="bg-white shadow-xl p-4 rounded">
+            <img src="assets/images/e-commerce.jpg" class="portfolio-Img w-full rounded mb-3"">
+            <h3 class="font-semibold">E-commerce Website</h3>
+          </div>
+           <!-- E-Commerce website 2 -->
+         
+          <div class="bg-white shadow-xl p-4 rounded">
+            <img src="assets/images/e-commerce3.jpg" class="portfolio-Img w-full rounded mb-3"">
+            <h3 class="font-semibold">E-commerce Website</h3>
+          </div>
+           <!-- E-Commerce website 3 -->
+          <div class="bg-white shadow-xl p-4 rounded">
+            <img src="assets/images/e-commerce4.jpg" class="portfolio-Img w-full rounded mb-3"">
+            <h3 class="font-semibold">E-commerce Website</h3>
+          </div>
+        </div>
+             <!-- LMS  -->
+        <div class="lms grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+           <!-- LMS website 3 -->
+          <div class="bg-white shadow-xl p-4 rounded">
+            <img src="assets/images/lms-1.jpg" class="portfolio-Img w-full rounded mb-3"">
+            <h3 class="font-semibold">LMS Website</h3>
+          </div>
+           <!-- LMS website 3 -->
+          <div class="bg-white shadow-xl p-4 rounded">
+            <img src="assets/images/lms3.jpg" class="portfolio-Img w-full rounded mb-3"">
+            <h3 class="font-semibold">LMS Website</h3>
+          </div>
+
+        </div>
+
+    </div>
+  </section>
+
+
+    <!-- ===== Portfolio Section End ===== -->
+
+   <!-- Contact Us Section Start -->
+<section id="contactus" 
+  class="relative mt-16 py-16 bg-cover bg-center"
+  style="background-image: url('https://images.unsplash.com/photo-1521791136064-7986c2920216');">
+  <div class="contact-bg max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    
+    <!-- Heading -->
+    <div class="text-center mb-10 sm:mb-14">
+      <h2 class="text-2xl sm:text-3xl lg:text-4xl font-semibold text-gray-700 
+                 underline decoration-red-500 decoration-2 underline-offset-4">
+        Contact Us
+      </h2>
+      <p class="text-gray-600 mt-4 text-sm sm:text-base">
+        Feel free to contact us for any questions or project inquiries.
+      </p>
+    </div>
+
+    <!-- Contact Grid -->
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12">
+      
+      <!-- Contact Form -->
+      <div class="bg-white p-6 sm:p-8 rounded-xl shadow-lg">
+        <form class="space-y-6">
+          
+          <div>
+            <label class="block text-gray-700 mb-2 text-sm sm:text-base">
+              Full Name
+            </label>
+            <input type="text"
+              class="w-full border border-gray-300 rounded-lg px-4 py-3 
+                     focus:outline-none focus:ring-2 focus:ring-red-400"
+              placeholder="Enter your name">
+          </div>
+
+          <div>
+            <label class="block text-gray-700 mb-2 text-sm sm:text-base">
+              Email Address
+            </label>
+            <input type="email"
+              class="w-full border border-gray-300 rounded-lg px-4 py-3 
+                     focus:outline-none focus:ring-2 focus:ring-red-400"
+              placeholder="Enter your email">
+          </div>
+
+          <div>
+            <label class="block text-gray-700 mb-2 text-sm sm:text-base">
+              Message
+            </label>
+            <textarea rows="5"
+              class="w-full border border-gray-300 rounded-lg px-4 py-3 
+                     focus:outline-none focus:ring-2 focus:ring-red-400"
+              placeholder="Write your message"></textarea>
+          </div>
+
+          <button type="submit"
+            class="w-full bg-red-500 text-white py-3 rounded-lg 
+                   hover:bg-red-600 transition duration-300 text-sm sm:text-base">
+            Send Message
+          </button>
+
+        </form>
+      </div>
+
+      <!-- Contact Information -->
+      <div class="flex items-center">
+        <div class="bg-white p-6 sm:p-8 rounded-xl shadow-lg w-full space-y-6">
+          
+          <div>
+            <h3 class="text-lg sm:text-xl font-semibold text-gray-700">
+              Address
+            </h3>
+            <p class="text-gray-600 mt-2 text-sm sm:text-base">
+              I-9, Islamabad, Pakistan
+            </p>
+          </div>
+
+          <div>
+            <h3 class="text-lg sm:text-xl font-semibold text-gray-700">
+              Phone
+            </h3>
+            <p class="text-gray-600 mt-2 text-sm sm:text-base">
+              +92 300 1234567
+            </p>
+          </div>
+
+          <div>
+            <h3 class="text-lg sm:text-xl font-semibold text-gray-700">
+              Email
+            </h3>
+            <p class="text-gray-600 mt-2 text-sm sm:text-base">
+              info@example.com
+            </p>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+<!-- Contact Us Section End -->
+
+  <!-- About Section Start -->
+<section id="about" class="mt-16 bg-gray-100 py-12 sm:py-16">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+    <!-- Heading -->
+    <div class="text-center mb-12">
+      <h2 class="text-2xl sm:text-3xl lg:text-4xl font-semibold text-gray-700 
+                 underline decoration-red-500 decoration-2 underline-offset-4">
+        About Us
+      </h2>
+      <p class="text-gray-600 mt-4 text-sm sm:text-base">
+        Learn more about who we are and what we do.
+      </p>
+    </div>
+
+    <!-- About Content -->
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-10 items-center">
+      
+      <!-- Image -->
+      <div>
+        <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f"
+             alt="About Image"
+             class="w-full h-auto rounded-xl shadow-lg">
+      </div>
+
+      <!-- Text Content -->
+      <div class="space-y-6">
+        <h3 class="text-xl sm:text-2xl font-semibold text-gray-800">
+          We Build Modern Web Solutions
+        </h3>
+
+        <p class="text-gray-600 text-sm sm:text-base leading-relaxed">
+          We are a passionate team dedicated to creating responsive and 
+          user-friendly websites and web applications. Our focus is on 
+          delivering high-quality digital solutions tailored to meet 
+          client needs.
+        </p>
+
+        <p class="text-gray-600 text-sm sm:text-base leading-relaxed">
+          From portfolio websites to full-stack applications, we combine 
+          creativity and technology to build impactful digital experiences.
+        </p>
+
+        <!-- Button -->
+        <div>
+          <a href="#contactus"
+             class="inline-block bg-red-500 text-white px-6 py-3 rounded-lg 
+                    hover:bg-red-600 transition duration-300 text-sm sm:text-base">
+            Contact Us
+          </a>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+<!-- About Section End -->
+
+<!-- Footer Section Start -->
+<footer class="bg-gray-900 text-gray-300 mt-16">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+    
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10">
+
+      <!-- Company Info -->
+      <div>
+        <h3 class="text-xl font-semibold text-white mb-4">MyBusiness</h3>
+        <p class="text-sm leading-relaxed">
+          We build modern and responsive websites with clean UI and powerful functionality.
+          Our mission is to deliver quality digital solutions.
+        </p>
+      </div>
+
+      <!-- Quick Links -->
+      <div>
+        <h3 class="text-xl font-semibold text-white mb-4">Quick Links</h3>
+        <ul class="space-y-2 text-sm">
+          <li><a href="#home" class="hover:text-red-500 transition">Home</a></li>
+          <li><a href="#about" class="hover:text-red-500 transition">About</a></li>
+          <li><a href="#services" class="hover:text-red-500 transition">Services</a></li>
+          <li><a href="#portfolio" class="hover:text-red-500 transition">Portfolio</a></li>
+          <li><a href="#contactus" class="hover:text-red-500 transition">Contact</a></li>
+        </ul>
+      </div>
+
+      <!-- Services -->
+      <div>
+        <h3 class="text-xl font-semibold text-white mb-4">Services</h3>
+        <ul class="space-y-2 text-sm">
+          <li><a href="#" class="hover:text-red-500 transition">Web Design</a></li>
+          <li><a href="#" class="hover:text-red-500 transition">Frontend Development</a></li>
+          <li><a href="#" class="hover:text-red-500 transition">Backend Development</a></li>
+          <li><a href="#" class="hover:text-red-500 transition">Full Stack Projects</a></li>
+        </ul>
+      </div>
+
+      <!-- Contact Info -->
+      <div>
+        <h3 class="text-xl font-semibold text-white mb-4">Contact Info</h3>
+        <ul class="space-y-2 text-sm">
+          <li>Email: 
+            <a href="mailto:business@example.com" class="hover:text-red-500 transition">
+              business@example.com
+            </a>
+          </li>
+          <li>Phone: +92 300 1234567</li>
+          <li>Islamabad, Pakistan</li>
+        </ul>
+
+        <!-- Social Icons -->
+        <div class="flex space-x-4 mt-6">
+          <a href="#" class="hover:text-red-500 transition">Facebook</a>
+          <a href="#" class="hover:text-red-500 transition">Instagram</a>
+          <a href="#" class="hover:text-red-500 transition">LinkedIn</a>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Bottom Footer -->
+    <div class="border-t border-gray-700 mt-10 pt-6 text-center text-sm text-gray-400">
+      © 2026 MyBusiness. All rights reserved.
+    </div>
+
+  </div>
+</footer>
+<!-- Footer Section End -->
+</body>
+
+</html>
